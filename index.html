@@ -64,6 +64,14 @@
   .nav-links a.link{font-size:15px;font-weight:500;color:var(--grey);transition:color .15s;}
   .nav-links a.link:hover{color:var(--navy);}
   .nav-toggle{display:none;}
+  section[id],header[id]{scroll-margin-top:84px;}
+  @media(max-width:640px){
+    .nav .brand-sub{display:none;}
+    .nav .nav-links a.nav-book,.nav .nav-links a[href="#programme"]{display:none !important;}
+    .nav .nav-inner{flex-wrap:nowrap !important;min-height:56px;}
+    .nav .nav-links{flex-wrap:nowrap !important;}
+    section[id],header[id]{scroll-margin-top:68px;}
+  }
   .nav-cta{padding:8px 16px;font-size:13.5px;border-radius:7px;box-shadow:none;}
   /* single header CTA: holds its space but stays out of the way until the hero has scrolled past */
   .has-js .nav-cta{opacity:0;pointer-events:none;transform:translateY(-4px);transition:opacity .25s ease,transform .25s ease;}
@@ -102,6 +110,28 @@
   /* ---- Section scaffold ---- */
   section{padding:48px 0;}
   .section-tint{background:var(--lightblue);}
+  .chapter-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:44px;align-items:start;}
+  .chapter-cover{width:100%;height:auto;border-radius:4px;box-shadow:0 18px 40px rgba(27,63,107,0.28);}
+  .chapter-list{margin:6px 0 4px;padding:0;list-style:none;max-width:60ch;}
+  .chapter-list li{position:relative;padding:7px 0 7px 26px;font-size:17px;color:var(--ink,#1F2937);}
+  .chapter-list li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--blue);}
+  @media(max-width:760px){.chapter-grid{grid-template-columns:110px minmax(0,1fr);gap:20px;}.chapter-grid > div{display:contents;}
+    .chapter-cover{grid-row:1 / span 2;align-self:start;}
+    .chapter-grid .kicker{grid-column:2;margin-bottom:4px;}
+    .chapter-grid .section-title{grid-column:2;font-size:24px;margin-bottom:0;}
+    .chapter-grid .lead,.chapter-grid .chapter-list,.chapter-grid .signup,.chapter-grid .signup-msg,.chapter-grid .small{grid-column:1 / -1;}
+    .chapter-grid{grid-template-columns:84px minmax(0,1fr);gap:14px 18px;}
+    .chapter-grid .kicker{display:none;}
+    .chapter-cover{grid-row:auto;align-self:center;}
+    .chapter-grid .section-title{font-size:23px;line-height:1.2;}
+    .chapter-grid .lead{display:none;}
+    .chapter-grid .signup{order:3;margin-top:4px;}
+    .chapter-grid .signup-msg{order:4;}
+    .chapter-grid .small{order:5;margin-top:0;}
+    .chapter-grid .chapter-list{order:6;margin-top:6px;}
+    .chapter-list li{font-size:16px;padding:5px 0 5px 24px;}
+    .chapter-list li::before{top:13px;}
+  }
   .section-navy{background:var(--navy);color:#fff;}
   .kicker{font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue);margin-bottom:14px;}
   .section-navy .kicker{color:#9CC6E8;}
@@ -448,18 +478,26 @@
 
 <!-- ================= FREE CHAPTER ================= -->
 <section class="section-tint" id="chapter">
-  <div class="wrap">
+  <div class="wrap chapter-grid">
+    <img class="chapter-cover" src="/book-assets/cover.png" alt="Make a Fuss, by James Baker" width="300" height="450" loading="lazy">
+    <div>
     <div class="kicker">Free</div>
-    <h2 class="section-title">Read the introduction and chapter one</h2>
-    <p class="lead">See whether the book is for you before you buy it. Tell me where to send it and it&rsquo;s yours.</p>
+    <h2 class="section-title">Read chapter one of Make a Fuss, free</h2>
+    <p class="lead">The introduction and chapter one, sent to your inbox. In it:</p>
+    <ul class="chapter-list">
+      <li>Why the ache you&rsquo;ve been putting down to your age is far more likely a fault, and why faults can be fixed</li>
+      <li>The knee that was heading for a replacement, and what was really behind it</li>
+      <li>How the rest of the book teaches you to read your own body</li>
+    </ul>
     <form class="signup" id="chapterForm" action="#" method="post">
-      <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" required>
+      <input type="email" name="email" placeholder="Your email address" aria-label="Your email address" autocomplete="email" required>
       <input type="text" name="hp_field" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <label class="optin"><input type="checkbox" name="fortnightly" value="yes"> <span>Also send me your fortnightly email, with one thing to try.</span></label>
       <button type="submit" class="btn">Send me chapter one</button>
+      <label class="optin"><input type="checkbox" name="fortnightly" value="yes"> <span>Also send me your fortnightly email, with one thing to try.</span></label>
     </form>
     <p class="signup-msg" id="chapterMsg" hidden></p>
-    <p class="small">Leave the box empty and you&rsquo;ll get the chapter and nothing else. If you tick it, you can unsubscribe whenever you like. <a href="https://jbhealth.co.uk/programs/privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+    <p class="small">One email with the chapter. Nothing else unless you tick the box, and you can unsubscribe whenever you like. <a href="https://jbhealth.co.uk/programs/privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+    </div>
   </div>
 </section>
 
