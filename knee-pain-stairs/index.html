@@ -368,6 +368,13 @@
   .pt p{font-size:17.5px;color:#39424c;max-width:58ch;}.pt p+p{margin-top:12px;}
   .pt .hero-cta{margin-top:22px;}
   @media(max-width:640px){.pt{grid-template-columns:minmax(0,1fr);gap:18px;}.pt img{width:120px;}.test{padding:20px 18px;}}
+  .fig{margin:14px auto 16px;}.fig .fr{position:relative;background:#F2EFEA;border-radius:12px;overflow:hidden;isolation:isolate;}
+  .fig video,.fig .fr img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;border-radius:0;}
+  .fig.tall{max-width:215px;}.fig.wide{max-width:460px;}.fig.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;}.fig.two.tall{max-width:340px;}.fig.two.wide{max-width:none;}
+  .fig figure{margin:0;}.fig figcaption{font-size:14px;color:var(--muted,#5d6b78);text-align:center;margin-top:6px;}
+  .fig .play{display:block;width:100%;min-height:44px;margin-top:8px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy);font:600 15px 'DM Sans',sans-serif;cursor:pointer;}.fig .play[hidden]{display:none;}
+  @media(min-width:760px){.mv .fig.tall{float:right;width:200px;margin:4px 0 16px 28px;}.mv .fig.two.tall{width:300px;}.mv .film{clear:both;}}
+  .more{list-style:none;margin:6px 0 0 !important;}.more li{padding:7px 0 !important;font-weight:600;}
 </style>
 <link rel="canonical" href="https://jbhealth.co.uk/knee-pain-stairs/">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -457,6 +464,7 @@
     <div class="mv">
       <h3>1. Heel drop off a step</h3>
       <p class="why">Frees your ankle so it can bend on the stairs.</p>
+      <div class="fig tall"><div class="fr" style="aspect-ratio:434/700"><video data-src="/programs/clips/83305c57e5aa20369eebf8a7fb606150b3e20db46977d3c1206ca35edadcfee1.mp4" poster="/moves/calf-raises-heel-drop-slow-lowering-start.jpg" muted loop playsinline preload="none" aria-label="Wooden figure lowering its heels off a step"></video></div><button type="button" class="play" hidden>Play the movement</button></div>
       <p>Stand on the bottom stair with the balls of your feet on the edge and a hand on the rail. Feet straight ahead. Let both heels sink slowly below the step until you feel a stretch low in your calf. Pause, then come back up.</p>
       <p class="amt">10 to 15 slow ones, once or twice a day.</p>
       <div class="film" data-id="mcThP8X29ME"><button type="button" aria-label="Play the film: Heel drop off a step"><img src="https://i.ytimg.com/vi/mcThP8X29ME/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Heel drop off a step</span></button></div>
@@ -464,13 +472,15 @@
     <div class="mv">
       <h3>2. Clamshell</h3>
       <p class="why">Wakes up the muscle on the side of your hip that steers your knee.</p>
-      <p>Lie on your side with your knees bent and your feet together. Keep your feet touching and lift your top knee, as far as you can without your hips rolling back. Pause, then lower it slowly. You should feel it on the side of your hip, and it asks nothing of a sore knee.</p>
+      <div class="fig two wide"><figure><div class="fr" style="aspect-ratio:640/366"><img src="/moves/clamshell-start.jpg" width="640" height="366" alt="Wooden figure doing a clamshell: start" loading="lazy"></div><figcaption>Start</figcaption></figure><figure><div class="fr" style="aspect-ratio:640/366"><img src="/moves/clamshell-finish.jpg" width="640" height="366" alt="Wooden figure doing a clamshell: finish" loading="lazy"></div><figcaption>Finish</figcaption></figure></div>
+      <p>Lie on your side with your knees bent and your feet together. Keep your feet touching and lift your top knee, as far as you can without your hips rolling back. Pause, then lower it slowly. You should feel it on the side of your hip, and it asks nothing of a sore knee. The figure has a band on, but start without one.</p>
       <p class="amt">2 or 3 sets of 12 to 15 each side.</p>
       <div class="film" data-id="jQDWhvjpTFM"><button type="button" aria-label="Play the film: Clamshell"><img src="https://i.ytimg.com/vi/jQDWhvjpTFM/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Clamshell</span></button></div>
     </div>
     <div class="mv last">
       <h3>3. Sit to stand</h3>
       <p class="why">Builds the brakes. Lowering yourself slowly is the same work your leg does going down stairs.</p>
+      <div class="fig tall"><div class="fr" style="aspect-ratio:434/700"><video data-src="/programs/clips/8830990dfa9fd7f76e561843a1de27c9c5b303c981ec0ae22e8b902aabb62130.mp4" poster="/moves/box-squat-start.jpg" muted loop playsinline preload="none" aria-label="Wooden figure sitting back to a box and standing up"></video></div><button type="button" class="play" hidden>Play the movement</button></div>
       <p>Sit on the front half of a sturdy chair, feet flat and hip-width apart. Lean forward and stand up without using your hands if you can. Then take your time going down, sending your hips back to find the seat. Keep your knees in line with your middle toes and don&rsquo;t let them fall inwards. Sit right down, then go again.</p>
       <p class="amt">2 or 3 sets of 8 to 12. Too hard? Use a higher seat.</p>
       <div class="film" data-id="gJyV9r1wNuE"><button type="button" aria-label="Play the film: Sit to stand"><img src="https://i.ytimg.com/vi/gJyV9r1wNuE/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Sit to stand</span></button></div>
@@ -511,6 +521,17 @@
       </div>
     </div>
   </div>
+</section>
+
+<section id="more">
+  <div class="wrap"><div class="art">
+    <h2 style="margin-top:0;">More like this</h2>
+    <ul class="more">
+      <li><a class="t" href="/shoulder-pain-reaching/">Why does my shoulder hurt when I reach up or behind me?</a></li>
+      <li><a class="t" href="/tight-hips/">Can tight hips cause knee and back pain?</a></li>
+      <li><a class="t" href="/stiff-lower-back/">Why is my lower back so stiff in the morning?</a></li>
+    </ul>
+  </div></div>
 </section>
 
 <!-- ================= FOOTER ================= -->
@@ -582,6 +603,16 @@
 document.querySelectorAll('.film button').forEach(function(b){b.addEventListener('click',function(){
   var p=b.parentNode,i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+p.dataset.id+'?autoplay=1&rel=0&playsinline=1';
   i.allow='autoplay;encrypted-media;picture-in-picture';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');p.innerHTML='';p.appendChild(i);});});
+</script>
+<script>
+/* The wooden figure clips: each loads as you reach it, plays silently on a loop and stops when it's off screen. */
+(function(){var v=[].slice.call(document.querySelectorAll('.fig video'));if(!v.length)return;
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function load(x){if(!x.getAttribute('src'))x.src=x.getAttribute('data-src')}
+function go(x){load(x);var p=x.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='NotAllowedError')btn(x)})}
+function btn(x){var b=x.closest('.fig').querySelector('.play');b.hidden=false;b.onclick=function(){if(still)x.loop=false;go(x);if(!still)b.hidden=true}}
+if(still||!('IntersectionObserver' in window)){v.forEach(btn);return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else e.target.pause()})},{rootMargin:'150px 0px'});v.forEach(function(x){o.observe(x)})})();
 </script>
 </body>
 </html>

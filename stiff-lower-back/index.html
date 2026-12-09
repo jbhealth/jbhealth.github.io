@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stiff Lower Back in the Morning? What Helps | JB Health</title>
+<meta name="description" content="Why your lower back is stiff first thing or after sitting, how to move in the first half hour, a quick test, and three moves to start on, with films.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1B3F6B;
+    --blue:#2E86C1;
+    --lightblue:#EAF4FB;
+    --dark:#1A1A1A;
+    --white:#FAFCFE;
+    --border:rgba(27,63,107,0.12);
+    --grey:#5C6B7A;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'DM Sans',sans-serif;
+    color:var(--dark);
+    background:var(--white);
+    line-height:1.65;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:'Playfair Display',serif;line-height:1.12;color:var(--navy);}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+  .narrow{max-width:760px;margin-left:auto;margin-right:auto;}
+  a{color:inherit;text-decoration:none;}
+
+  /* ---- Buttons ---- */
+  .btn{
+    display:inline-block;background:var(--blue);color:#fff;
+    font-weight:600;font-size:16px;letter-spacing:0.01em;
+    padding:15px 32px;border-radius:8px;transition:all .2s ease;
+    box-shadow:0 6px 20px rgba(46,134,193,0.28);
+  }
+  .btn:hover{background:var(--navy);transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,63,107,0.32);}
+  .btn-ghost{
+    display:inline-block;background:transparent;color:var(--navy);
+    font-weight:600;font-size:15px;padding:11px 22px;border-radius:8px;
+    border:1.5px solid var(--navy);transition:all .2s ease;
+  }
+  .btn-ghost:hover{background:var(--navy);color:#fff;}
+
+  /* ---- Navbar ---- */
+  .nav{
+    position:sticky;top:0;z-index:50;background:rgba(250,252,254,0.88);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--border);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;}
+  .brand{font-family:'Playfair Display',serif;font-weight:800;font-size:24px;color:var(--navy);letter-spacing:-0.01em;}
+  .brand span{color:var(--blue);}
+  .nav-left{display:flex;align-items:center;gap:14px;}
+  .brand-lockup{display:flex;flex-direction:column;gap:4px;line-height:1.05;}
+  .brand-sub{font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:0.10em;text-transform:uppercase;color:var(--blue);}
+  .nav-links{display:flex;align-items:center;gap:20px;}
+  .nav-links a.link{font-size:15px;font-weight:500;color:var(--grey);transition:color .15s;}
+  .nav-links a.link:hover{color:var(--navy);}
+  .nav-toggle{display:none;}
+  section[id],header[id]{scroll-margin-top:84px;}
+  @media(max-width:640px){
+    .nav .brand-sub{display:none;}
+    .nav .nav-links a.nav-book,.nav .nav-links a.nav-prog{display:none !important;}
+    .nav .nav-inner{flex-wrap:nowrap !important;min-height:56px;}
+    .nav .nav-links{flex-wrap:nowrap !important;}
+    section[id],header[id]{scroll-margin-top:68px;}
+  }
+  .nav-cta{padding:8px 16px;font-size:13.5px;border-radius:7px;box-shadow:none;}
+  /* single header CTA: holds its space but stays out of the way until the hero has scrolled past */
+  .has-js .nav-cta{opacity:0;pointer-events:none;transform:translateY(-4px);transition:opacity .25s ease,transform .25s ease;}
+  .has-js .nav.past-hero .nav-cta{opacity:1;pointer-events:auto;transform:none;}
+  @media(prefers-reduced-motion:reduce){.has-js .nav-cta{transition:none;transform:none;}}
+
+  @media(max-width:820px){
+    .nav-links a.link{display:inline-flex;font-size:13.5px;}
+    .nav-links a.nav-book{display:inline-flex;font-size:14px;}     /* book link survives on mobile */
+    .nav-inner{flex-wrap:wrap;height:auto;min-height:60px;row-gap:8px;column-gap:14px;padding-top:8px;padding-bottom:8px;align-items:center;}
+    .nav-left{display:contents;}                 /* dissolve wrapper so brand joins the nav row */
+    .brand-lockup{order:1;}
+    .nav-links{order:2;margin-left:auto;flex-wrap:wrap;gap:14px;}
+    .nav-cta{padding:6px 12px;font-size:13px;}
+    .hero .eyebrow{letter-spacing:0.08em;font-size:12px;padding:6px 14px;}
+  }
+
+  /* ---- Hero ---- */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:56px 0 32px;
+    background:
+      radial-gradient(900px 400px at 78% -8%, rgba(46,134,193,0.10), transparent 60%),
+      linear-gradient(180deg, var(--white) 0%, var(--lightblue) 100%);
+  }
+  .hero .eyebrow{
+    display:inline-block;font-size:13px;font-weight:600;letter-spacing:0.14em;
+    text-transform:uppercase;color:var(--blue);margin-bottom:22px;text-align:center;line-height:1.5;
+    padding:7px 16px;border:1px solid rgba(46,134,193,0.3);border-radius:30px;background:rgba(255,255,255,0.6);
+  }
+  .hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:22ch;margin-bottom:18px;}
+  .hero .sub{font-size:clamp(18px,2.4vw,22px);color:var(--grey);max-width:46ch;margin-bottom:28px;line-height:1.5;}
+  .hero-cta{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+  .hero-note{font-size:15px;color:var(--grey);margin-top:20px;}
+
+  /* ---- Section scaffold ---- */
+  section{padding:48px 0;}
+  .section-tint{background:var(--lightblue);}
+  .chapter-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:44px;align-items:start;}
+  .chapter-cover{width:100%;height:auto;border-radius:4px;box-shadow:0 18px 40px rgba(27,63,107,0.28);}
+  .chapter-list{margin:6px 0 4px;padding:0;list-style:none;max-width:60ch;}
+  .chapter-list li{position:relative;padding:7px 0 7px 26px;font-size:17px;color:var(--ink,#1F2937);}
+  .chapter-list li::before{content:"";position:absolute;left:4px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--blue);}
+  @media(max-width:760px){.chapter-grid{grid-template-columns:110px minmax(0,1fr);gap:20px;}.chapter-grid > div{display:contents;}
+    .chapter-cover{grid-row:1 / span 2;align-self:start;}
+    .chapter-grid .kicker{grid-column:2;margin-bottom:4px;}
+    .chapter-grid .section-title{grid-column:2;font-size:24px;margin-bottom:0;}
+    .chapter-grid .lead,.chapter-grid .chapter-list,.chapter-grid .signup,.chapter-grid .signup-msg,.chapter-grid .small{grid-column:1 / -1;}
+    .chapter-grid{grid-template-columns:84px minmax(0,1fr);gap:14px 18px;}
+    .chapter-grid .kicker{display:none;}
+    .chapter-cover{grid-row:auto;align-self:center;}
+    .chapter-grid .section-title{font-size:23px;line-height:1.2;}
+    .chapter-grid .lead{display:none;}
+    .chapter-grid .signup{order:3;margin-top:4px;}
+    .chapter-grid .signup-msg{order:4;}
+    .chapter-grid .small{order:5;margin-top:0;}
+    .chapter-grid .chapter-list{order:6;margin-top:6px;}
+    .chapter-list li{font-size:16px;padding:5px 0 5px 24px;}
+    .chapter-list li::before{top:13px;}
+  }
+  .section-navy{background:var(--navy);color:#fff;}
+  .kicker{font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue);margin-bottom:14px;}
+  .section-navy .kicker{color:#9CC6E8;}
+  h2.section-title{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-bottom:14px;}
+  .section-navy h2.section-title{color:#fff;}
+  .lead{font-size:19px;color:var(--grey);max-width:60ch;}
+  .section-navy .lead{color:rgba(255,255,255,0.82);}
+
+
+  /* ---- Access block ---- */
+  .access-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px;}
+  .access-card{border-radius:14px;padding:22px 22px;}
+  .access-card h3{font-size:18px;font-weight:700;margin-bottom:12px;}
+  .access-card p{font-size:15.5px;color:#39424c;line-height:1.6;}
+  .access-card p+p{margin-top:10px;}
+  .access-card a{color:var(--blue);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(46,134,193,0.4);}
+  .access-solid{background:#fff;border:1.5px solid rgba(46,134,193,0.35);}
+  .access-redirect{background:rgba(27,63,107,0.035);border:1.5px solid var(--border);}
+  @media(max-width:820px){.access-grid{grid-template-columns:1fr;}}
+
+  /* ---- About (Meet James) ---- */
+  .about-grid{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:center;}
+  .about-photo{aspect-ratio:3/4;border-radius:16px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;overflow:hidden;}
+  .about-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+  .about-text h2{color:#fff;font-size:clamp(26px,3.6vw,38px);font-weight:700;margin-bottom:10px;}
+  .about-text p{color:rgba(255,255,255,0.82);font-size:16px;line-height:1.6;margin-bottom:12px;}
+  .about-chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px;}
+  .about-chip{font-size:13px;font-weight:600;color:#cfe2f4;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);border-radius:30px;padding:6px 14px;}
+  .about-quote{border-left:3px solid var(--blue);padding-left:16px;font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:#fff;line-height:1.45;margin-top:20px;}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:28px;}.about-photo{max-width:240px;margin:0 auto;}}
+
+
+
+  /* ---- What is it list ---- */
+  .get-list{list-style:none;margin-top:18px;max-width:760px;}
+  .get-list li{font-size:16px;color:#39424c;padding:9px 0 9px 32px;position:relative;border-bottom:1px solid rgba(27,63,107,0.08);line-height:1.55;}
+  .get-list li:last-child{border-bottom:none;}
+  .get-list li b{color:var(--navy);font-weight:600;}
+  .get-list li::before{content:"\2713";position:absolute;left:0;top:12px;color:var(--blue);font-weight:700;font-size:18px;}
+
+  /* ---- Testimonials ---- */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;}
+  .testi-card{
+    background:#fff;border:1px dashed rgba(27,63,107,0.25);border-radius:14px;padding:20px 20px;
+  }
+  .testi-card.filled{border:1px solid var(--border);box-shadow:0 10px 30px rgba(27,63,107,0.07);}
+  .testi-card p{font-size:15px;color:var(--grey);font-style:italic;line-height:1.6;}
+  .testi-meta{margin-top:12px;font-size:14px;font-weight:600;color:var(--navy);font-style:normal;}
+  @media(max-width:820px){.testi-grid{grid-template-columns:1fr;}}
+
+  /* ---- The book ---- */
+  .book-test{background:#fff;border-radius:12px;padding:24px;margin-top:28px;max-width:720px;box-shadow:0 14px 34px rgba(0,0,0,0.18);}
+  .book-test h3{font-size:18px;font-weight:700;color:var(--navy);margin-bottom:10px;}
+  .book-test p{font-size:15.5px;color:#39424c;line-height:1.6;}
+  .book-test p+p{margin-top:10px;}
+  .book-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 12px;max-width:460px;}
+  .book-pair figure{margin:0;}
+  .book-pair img{width:100%;border-radius:8px;display:block;}
+  .book-pair figcaption{font-size:12.5px;color:var(--grey);margin-top:6px;line-height:1.35;}
+  .test-film{margin:0 0 12px;}
+  .test-film a{color:var(--blue);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(46,134,193,0.4);}
+  .book-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px;}
+  .book-btn{background:#fff;color:var(--navy);}
+  .book-btn:hover{background:var(--lightblue);color:var(--navy);}
+  .yt-line{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,0.75);}
+  .yt-line a{color:#fff;text-decoration:underline;}
+
+  /* ---- Closing CTA (inside About) ---- */
+  .about-cta{margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,0.16);text-align:center;}
+  .about-cta h2{color:#fff;font-size:clamp(26px,4vw,40px);font-weight:700;margin-bottom:14px;}
+  .about-cta p{font-size:17px;color:rgba(255,255,255,0.82);max-width:48ch;margin:0 auto 24px;}
+  .about-cta .btn{background:#fff;color:var(--navy);box-shadow:0 8px 26px rgba(0,0,0,0.25);}
+  .about-cta .btn:hover{background:var(--lightblue);color:var(--navy);transform:translateY(-2px);}
+  .cta-actions{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;}
+  .btn-outline-light{display:inline-block;background:transparent;color:#fff;font-weight:600;font-size:16px;padding:13px 28px;border-radius:8px;border:1.5px solid rgba(255,255,255,0.5);transition:all .2s ease;}
+  .btn-outline-light:hover{background:#fff;color:var(--navy);border-color:#fff;transform:translateY(-2px);}
+
+  /* ---- Footer ---- */
+  footer{background:#13314f;color:rgba(255,255,255,0.7);padding:46px 0 40px;font-size:15px;}
+  .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;}
+  .foot-brand{font-family:'Playfair Display',serif;font-weight:800;font-size:20px;color:#fff;}
+  .foot-brand span{color:#9CC6E8;font-weight:500;font-size:14px;font-family:'DM Sans',sans-serif;display:block;margin-top:2px;}
+  .foot-links a{color:rgba(255,255,255,0.7);margin-left:22px;transition:color .15s;}
+  .foot-links a:hover{color:#fff;}
+  .foot-social{display:inline-flex;gap:14px;margin-left:22px;vertical-align:middle;}
+  .foot-social a{margin-left:0;display:inline-flex;align-items:center;}
+  .foot-copy{width:100%;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.12);font-size:13.5px;color:rgba(255,255,255,0.5);}
+
+  /* ---- load animation ---- */
+  .reveal{opacity:0;transform:translateY(22px);animation:rise .7s ease forwards;}
+  .d1{animation-delay:.05s;}.d2{animation-delay:.18s;}.d3{animation-delay:.31s;}.d4{animation-delay:.44s;}
+  @keyframes rise{to{opacity:1;transform:translateY(0);}}
+  @media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none;}}
+
+
+  .cta-email{margin-top:16px;font-size:15px;color:rgba(255,255,255,0.75);text-align:center;}
+  .email-plain{font-weight:600;color:inherit;user-select:all;-webkit-user-select:all;}
+
+
+  .btn{border:0;cursor:pointer;font-family:inherit;}
+  .talk-back{position:fixed;inset:0;background:rgba(27,63,107,.45);display:none;z-index:90;}
+  .talk-back.open{display:block;}
+  .talk-sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,100%);width:min(440px,100%);background:#fff;
+    border-radius:18px 18px 0 0;padding:22px 22px 30px;z-index:91;box-shadow:0 -10px 40px rgba(27,63,107,.25);
+    transition:transform .25s ease;font-family:inherit;}
+  .talk-sheet.open{transform:translate(-50%,0);}
+  .talk-sheet h3{margin:0 0 4px;font-size:20px;color:var(--navy);}
+  .talk-sheet p{margin:0 0 18px;font-size:15px;color:var(--grey);}
+  .talk-opt{display:flex;align-items:center;gap:14px;width:100%;padding:16px 18px;margin-bottom:10px;border-radius:12px;
+    border:1.5px solid #d9e6f2;background:#fff;color:var(--navy);font-size:17px;font-weight:600;text-decoration:none;}
+  .talk-opt:hover{background:var(--light);border-color:var(--blue);}
+  .talk-opt small{display:block;font-weight:400;font-size:13px;color:var(--grey);}
+  .talk-close{background:none;border:0;color:var(--grey);font-size:14px;margin-top:6px;cursor:pointer;font-family:inherit;}
+  @media(min-width:640px){.talk-sheet{bottom:auto;top:50%;transform:translate(-50%,-40%);border-radius:18px;opacity:0;pointer-events:none;}
+    .talk-sheet.open{transform:translate(-50%,-50%);opacity:1;pointer-events:auto;}}
+  .more-grid{grid-template-columns:1fr 1fr;}
+  @media(max-width:760px){.more-grid{grid-template-columns:1fr;}}
+  .pull{margin:26px 0 0;padding:16px 20px;border:1.5px solid rgba(46,134,193,0.35);border-left:4px solid var(--blue);border-radius:12px;background:#fff;box-shadow:0 8px 24px rgba(27,63,107,0.07);font-family:'Playfair Display',serif;font-style:italic;font-size:18px;line-height:1.45;color:var(--navy);max-width:62ch;}
+  .pull cite{display:block;margin-top:8px;font-family:'DM Sans',sans-serif;font-style:normal;font-size:14px;font-weight:600;color:var(--grey);}
+  .pull-light{color:#fff;margin-top:22px;}
+  .pull-light cite{color:#9CC6E8;}
+  .about-light{background:#fff;}
+  .about-light h2,.about-light .about-text p{color:var(--navy);}
+  .about-light .about-text p{color:#39424c;}
+  .about-light .kicker{color:var(--blue);}
+  .about-light .about-chip{background:var(--lightblue);color:var(--navy);border-color:rgba(46,134,193,.3);}
+  .about-light .about-quote{color:var(--navy);}
+
+  /* ---- Two ways ---- */
+  .way-card{display:flex;flex-direction:column;}
+  .way-card .way-top{display:flex;gap:16px;align-items:flex-start;}
+  .way-card img.cover{width:84px;height:auto;border-radius:6px;box-shadow:0 8px 20px rgba(27,63,107,0.22);flex:none;}
+  .way-price{font-size:14.5px;font-weight:600;color:var(--navy);margin-top:10px;}
+  .way-links{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 20px;}
+  /* ---- Steps ---- */
+  .steps{list-style:none;counter-reset:step;margin-top:22px;max-width:760px;}
+  .steps li{counter-increment:step;position:relative;padding:4px 0 16px 52px;font-size:16px;color:#39424c;line-height:1.55;}
+  .steps li::before{content:counter(step);position:absolute;left:0;top:2px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;}
+  .steps li b{display:block;color:var(--navy);font-weight:600;font-size:17px;}
+  /* ---- Programme split ---- */
+  .prog-split{display:grid;grid-template-columns:minmax(0,1fr) 300px;grid-template-rows:auto 1fr;grid-template-areas:"how shot" "start shot";column-gap:40px;row-gap:26px;align-items:start;margin-top:22px;}
+  .prog-how{grid-area:how;}
+  .prog-start{grid-area:start;}
+  .prog-shot{grid-area:shot;}
+  .quote-strip{background:var(--navy);padding:46px 0;}
+  .quote-strip blockquote{margin:0 auto;max-width:34em;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(20px,2.4vw,26px);line-height:1.45;color:#fff;}
+  .quote-strip cite{display:block;margin-top:12px;font-family:'DM Sans',sans-serif;font-style:normal;font-size:14.5px;font-weight:600;letter-spacing:0.02em;color:rgba(255,255,255,0.72);}
+  .prog-split .steps{margin-top:0;}
+  .prog-shot{margin:0;}
+  .prog-shot img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--border);box-shadow:0 14px 34px rgba(27,63,107,0.16);background:#fff;}
+  .prog-shot figcaption{font-size:14px;color:var(--grey);margin-top:12px;line-height:1.5;}
+  @media(max-width:820px){.prog-split{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"how" "shot" "start";row-gap:26px;}.prog-shot{max-width:340px;}}
+  /* ---- Free chapter ---- */
+  .signup{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:22px;max-width:560px;position:relative;}
+  .signup .btn{justify-self:start;}
+  .signup input{width:100%;box-sizing:border-box;font:inherit;font-size:17px;padding:14px 16px;border-radius:8px;border:1.5px solid rgba(27,63,107,0.3);background:#fff;color:var(--dark);min-width:0;}
+  .signup input:focus{outline:2px solid var(--blue);outline-offset:1px;}
+  .signup .optin{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:#39424c;line-height:1.5;cursor:pointer;}
+  .signup .optin input{-webkit-appearance:none;appearance:none;flex:none;width:22px;height:22px;padding:0;margin:1px 0 0;border:1.5px solid rgba(27,63,107,0.55);border-radius:5px;background:#fff;cursor:pointer;}
+  .signup .optin input:checked{border-color:var(--navy);background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.2 8.4l3.1 3.1 6.5-7' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/15px 15px no-repeat;}
+  .small{font-size:14.5px;color:var(--grey);margin-top:14px;max-width:60ch;}
+  .small a{color:var(--blue);border-bottom:1px solid rgba(46,134,193,0.4);}
+  .signup .hp{position:absolute;left:-9999px;top:0;width:1px;height:1px;opacity:0;padding:0;border:0;}
+  .signup-msg{margin-top:14px;font-weight:600;color:var(--navy);}
+  /* ---- Questions ---- */
+  .faq{max-width:760px;margin-top:20px;}
+  .faq details{border-bottom:1px solid rgba(27,63,107,0.12);padding:14px 0;}
+  .faq summary{cursor:pointer;font-weight:600;font-size:17px;color:var(--navy);list-style:none;position:relative;padding-right:32px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";position:absolute;right:4px;top:-2px;font-size:24px;font-weight:500;color:var(--blue);}
+  .faq details[open] summary::after{content:"\2212";}
+  .faq p{margin-top:10px;font-size:16px;color:#39424c;line-height:1.6;}
+
+  /* ---- Programme page ---- */
+  .ph-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:56px;align-items:center;}
+  .ph-shot{margin:0;height:500px;overflow:hidden;border-radius:16px;border:1px solid var(--border);box-shadow:0 18px 44px rgba(27,63,107,0.20);background:#fff;position:relative;}
+  .ph-shot img{width:100%;height:auto;display:block;}
+  .ph-shot::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;background:linear-gradient(180deg,rgba(255,255,255,0),#fff);}
+  .hero .ph-price{font-size:17px;font-weight:600;color:var(--navy);margin-top:20px;}
+  .prose p{font-size:17px;color:#39424c;max-width:62ch;}
+  .prose p+p{margin-top:14px;}
+  .aches{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;}
+  .ache{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px;}
+  .ache h3{font-size:20px;font-weight:700;margin-bottom:8px;}
+  .ache p{font-size:16px;color:#39424c;line-height:1.6;}
+  .how-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:start;margin-top:24px;}
+  .how-grid .steps{margin-top:0;}
+  .get-card h3{font-size:21px;margin-bottom:4px;}
+  .get-card .get-list{margin-top:8px;}
+  .get-card .get-price{font-size:16px;color:#39424c;margin-top:14px;}
+  .get-card .btn{margin-top:18px;width:100%;text-align:center;}
+  .diy{display:grid;grid-template-columns:110px minmax(0,1fr);gap:28px;align-items:center;max-width:760px;}
+  .diy img{width:100%;height:auto;border-radius:4px;box-shadow:0 12px 28px rgba(27,63,107,0.28);}
+  .diy p{font-size:17px;color:#39424c;max-width:56ch;}
+  .diy .way-links a{color:var(--blue);font-weight:600;border-bottom:1px solid rgba(46,134,193,0.4);}
+  .faq p a{color:var(--blue);border-bottom:1px solid rgba(46,134,193,0.4);}
+  @media(max-width:900px){.how-grid{grid-template-columns:minmax(0,1fr);gap:26px;}}
+  @media(max-width:820px){.ph-grid{grid-template-columns:minmax(0,1fr);gap:32px;}.ph-shot{max-width:300px;height:430px;}}
+  @media(max-width:680px){.aches{grid-template-columns:minmax(0,1fr);}.diy{grid-template-columns:84px minmax(0,1fr);gap:18px;}}
+
+  /* ---- Ache page ---- */
+  .art{max-width:720px;margin:0 auto;}
+  .art .mv + p{margin-top:26px;}
+  .art-hero h1{max-width:18ch;}
+  .art-hero .sub{max-width:54ch;}
+  .byline{font-size:15px;color:var(--grey);}
+  .art p,.art li{font-size:17.5px;color:#39424c;line-height:1.65;}
+  .art p+p{margin-top:15px;}
+  .art h2{font-size:clamp(25px,3.2vw,32px);font-weight:700;margin:46px 0 12px;scroll-margin-top:90px;}
+  .art h2:first-child{margin-top:0;}
+  .art a.t{color:var(--blue);border-bottom:1px solid rgba(46,134,193,0.45);}
+  .art ul{margin:12px 0 0 22px;}.art ul li{padding:4px 0;}
+  .art ol.do{margin:14px 0 0 22px;}.art ol.do li{padding:5px 0 5px 4px;}
+  .see{margin:26px 0 0;padding:16px 20px;border:1.5px solid rgba(46,134,193,0.35);border-radius:12px;background:#fff;}
+  .test{background:var(--lightblue);border-radius:16px;padding:26px;margin-top:20px;}
+  .test h3,.mv h3{font-size:21px;font-weight:700;}
+  .test .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 4px;max-width:460px;}
+  .test figure{margin:0;}.test .pair img{width:100%;height:auto;display:block;border-radius:10px;}
+  .test figcaption{font-size:14px;color:var(--grey);margin-top:7px;line-height:1.4;}
+  .mv{padding:26px 0 28px;border-bottom:1px solid rgba(27,63,107,0.14);}
+  .mv.last{border-bottom:0;padding-bottom:0;}
+  .mv .why{font-size:16px;color:var(--grey);margin:4px 0 10px;}
+  .mv .amt{margin-top:12px;font-weight:600;color:var(--navy);}
+  .film{margin-top:16px;border-radius:12px;overflow:hidden;background:linear-gradient(150deg,#2b5c93,var(--navy) 60%);aspect-ratio:16/9;}
+  .film button{all:unset;box-sizing:border-box;display:block;position:relative;width:100%;height:100%;cursor:pointer;}
+  .film button:focus-visible{outline:3px solid #7FC0EC;outline-offset:-3px;}
+  .film img{width:100%;height:100%;object-fit:cover;display:block;}
+  .film .pl{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:rgba(27,63,107,.9);box-shadow:0 0 0 2px rgba(255,255,255,.75);}
+  .film .pl::after{content:"";position:absolute;top:21px;left:26px;border-left:18px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent;}
+  .film .lb{position:absolute;left:14px;bottom:12px;background:rgba(19,49,79,.88);color:#fff;font-size:14.5px;font-weight:600;padding:5px 11px;border-radius:7px;}
+  .film iframe{width:100%;height:100%;border:0;display:block;}
+  .pt{display:grid;grid-template-columns:150px minmax(0,1fr);gap:30px;align-items:start;max-width:860px;margin:0 auto;}
+  .pt img{width:100%;height:auto;border-radius:14px;display:block;}
+  .pt p{font-size:17.5px;color:#39424c;max-width:58ch;}.pt p+p{margin-top:12px;}
+  .pt .hero-cta{margin-top:22px;}
+  @media(max-width:640px){.pt{grid-template-columns:minmax(0,1fr);gap:18px;}.pt img{width:120px;}.test{padding:20px 18px;}}
+  .fig{margin:14px auto 16px;}.fig .fr{position:relative;background:#F2EFEA;border-radius:12px;overflow:hidden;isolation:isolate;}
+  .fig video,.fig .fr img{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;border-radius:0;}
+  .fig.tall{max-width:215px;}.fig.wide{max-width:460px;}.fig.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;}.fig.two.tall{max-width:340px;}.fig.two.wide{max-width:none;}
+  .fig figure{margin:0;}.fig figcaption{font-size:14px;color:var(--muted,#5d6b78);text-align:center;margin-top:6px;}
+  .fig .play{display:block;width:100%;min-height:44px;margin-top:8px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy);font:600 15px 'DM Sans',sans-serif;cursor:pointer;}.fig .play[hidden]{display:none;}
+  @media(min-width:760px){.mv .fig.tall{float:right;width:200px;margin:4px 0 16px 28px;}.mv .fig.two.tall{width:300px;}.mv .film{clear:both;}}
+  .more{list-style:none;margin:6px 0 0 !important;}.more li{padding:7px 0 !important;font-weight:600;}
+</style>
+<link rel="canonical" href="https://jbhealth.co.uk/stiff-lower-back/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="180x180" href="/icon-180.png">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jbhealth.co.uk/stiff-lower-back/">
+<meta property="og:title" content="Why is my lower back so stiff in the morning?">
+<meta property="og:description" content="Why your lower back is stiff first thing or after sitting, how to move in the first half hour, a quick test, and three moves to start on, with films.">
+<meta property="og:image" content="https://jbhealth.co.uk/james.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why is my lower back so stiff in the morning?",
+  "description": "Why your lower back is stiff first thing or after sitting, how to move in the first half hour, a quick test, and three moves to start on, with films.",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "inLanguage": "en-GB",
+  "mainEntityOfPage": "https://jbhealth.co.uk/stiff-lower-back/",
+  "image": "https://jbhealth.co.uk/book-assets/hinge-good.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://jbhealth.co.uk/#james",
+    "name": "James Baker",
+    "jobTitle": "Personal trainer",
+    "url": "https://jbhealth.co.uk/#about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://jbhealth.co.uk/#business",
+    "name": "JB Health",
+    "url": "https://jbhealth.co.uk/"
+  }
+}
+</script>
+<script>document.documentElement.classList.add('has-js');</script>
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <div class="nav-left">
+      <a href="/" class="brand-lockup"><span class="brand">JB<span>Health</span></span><span class="brand-sub">Training for Life</span></a>
+    </div>
+    <div class="nav-links">
+      <a href="/book.html" class="link nav-book">The book</a>
+      <a href="/programme/" class="link nav-prog">The programme</a>
+      <a href="/#chapter" class="link">Free chapter</a>
+      <button type="button" class="btn nav-cta" data-talk data-subject="My%20lower%20back%20is%20stiff%20in%20the%20morning">Let&rsquo;s talk</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero art-hero" id="top">
+  <div class="wrap"><div class="art">
+    <h1>Why is my lower back so stiff in the morning?</h1>
+    <p class="sub">Often because it spends all day doing your hips&rsquo; work as well as its own, and then it lies still all night. A long sit does the same thing. How you move first thing helps, and so does teaching your back to hold steady.</p>
+    <p class="byline">By James Baker, personal trainer for the over 50s. 9 December 2026.</p>
+  </div></div>
+</header>
+
+<section>
+  <div class="wrap"><div class="art">
+    <p>The first few minutes are the worst. Getting your socks on turns into an event. Then you get going, it eases off, and you forget about it until tomorrow, or until you&rsquo;ve sat through a film.</p>
+    <p class="see">Numbness between your legs, trouble with your bladder or bowels, or weakness or numbness in both legs is a 999 job. <a class="t" href="#looked-at">Here&rsquo;s when to get it looked at.</a></p>
+
+    <h2>What&rsquo;s making it stiff</h2>
+    <p>When you bend down to pick something up, your back isn&rsquo;t meant to do the bending. Your hips are. Your back&rsquo;s job is to stay long and hold still while they move.</p>
+    <p>Years of sitting leave your hips stiff and the muscles that steady your back half asleep. So your back bends when it should be holding, hundreds of times a day, and by the evening it&rsquo;s had enough. You can rub it and rest it as much as you like, but if nothing else changes, it&rsquo;ll be the same tomorrow.</p>
+
+    <h2>Go easy for the first half hour</h2>
+    <p>Get up and move about, but don&rsquo;t fold yourself in half straight away. In <a class="t" href="https://pubmed.ncbi.nlm.nih.gov/9854759/" target="_blank" rel="noopener">one small trial</a>, people with long-running back pain were taught to avoid bending early in the morning, and their pain came down.</p>
+    <p>So sit down and bring your foot up to you to get your socks on. Bend from your hips to feed the cat. Leave the weeding until later. And don&rsquo;t lie in bed waiting for it to pass, because staying still is what stiffened it up.</p>
+
+    <h2>Check how you bend</h2>
+    <p>Do this later in the day, once you&rsquo;ve loosened off. You need a mirror to your side, or your phone propped up filming.</p>
+    <div class="test">
+      <h3>The hinge test</h3>
+      <ol class="do">
+        <li>Stand tall, side on to the mirror, feet about hip-width apart. Soften your knees a little and keep them there.</li>
+        <li>Push your hips back, as if you were closing a car door with your backside, and let your chest tip forward.</li>
+        <li>Let your arms hang. Don&rsquo;t reach for the floor.</li>
+        <li>Come back up to tall, then do it a few more times and watch your back.</li>
+      </ol>
+      <div class="pair">
+        <figure><img src="/book-assets/hinge-good.jpg" width="655" height="1059" alt="Hinge test done well: the back holds one flat line as the hips go back" loading="lazy"><figcaption>Good: back holds one flat line</figcaption></figure>
+        <figure><img src="/book-assets/hinge-fault.jpg" width="655" height="1059" alt="Hinge test showing the fault: the back rounds over instead of staying flat" loading="lazy"><figcaption>Fault: back rounds over</figcaption></figure>
+      </div>
+      <p style="margin-top:16px;">How far you get doesn&rsquo;t matter. If your back stays long and flat, your hips are doing the work. If it rounds over, your back is doing it for them.</p>
+      <div class="film" data-id="b5rrViOxW8E"><button type="button" aria-label="Play the film: Hinge test"><img src="https://i.ytimg.com/vi/b5rrViOxW8E/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Hinge test</span></button></div>
+    </div>
+
+    <h2>Three moves to start with</h2>
+    <p>You won&rsquo;t find sit-ups here. They bend your back over and over, and that&rsquo;s what we&rsquo;re trying to give it a break from. These teach it to hold still while the rest of you moves. Stop if one brings on a sharp pain or sends it down your leg.</p>
+    <div class="mv">
+      <h3>1. Dead bug</h3>
+      <p class="why">Teaches your back to stay put while your arms and legs move.</p>
+      <div class="fig two wide"><figure><div class="fr" style="aspect-ratio:640/343"><img src="/moves/dead-bug-arms-and-legs-start.jpg" width="640" height="343" alt="Wooden figure doing a dead bug: start" loading="lazy"></div><figcaption>Start</figcaption></figure><figure><div class="fr" style="aspect-ratio:640/343"><img src="/moves/dead-bug-arms-and-legs-finish.jpg" width="640" height="343" alt="Wooden figure doing a dead bug: finish" loading="lazy"></div><figcaption>Finish</figcaption></figure></div>
+      <p>Lie on your back with your knees up over your hips and your arms up to the ceiling. Press the small of your back gently into the floor. Slowly lower one arm behind you and straighten the opposite leg, then bring them back and swap. If your back lifts, don&rsquo;t go so far. Keep breathing.</p>
+      <p class="amt">5 to 8 slow ones each side, a round or two.</p>
+      <div class="film" data-id="ipoMwPhzBOg"><button type="button" aria-label="Play the film: Dead bug"><img src="https://i.ytimg.com/vi/ipoMwPhzBOg/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Dead bug</span></button></div>
+    </div>
+    <div class="mv">
+      <h3>2. Bird dog</h3>
+      <p class="why">The same job on your hands and knees, with a bit more to hold.</p>
+      <div class="fig two wide"><figure><div class="fr" style="aspect-ratio:640/299"><img src="/moves/bird-dog-start.jpg" width="640" height="299" alt="Wooden figure doing a bird dog: start" loading="lazy"></div><figcaption>Start</figcaption></figure><figure><div class="fr" style="aspect-ratio:640/299"><img src="/moves/bird-dog-finish.jpg" width="640" height="299" alt="Wooden figure doing a bird dog: finish" loading="lazy"></div><figcaption>Finish</figcaption></figure></div>
+      <p>Start on your hands and knees with your back flat. Reach one arm forward and the opposite leg back until they&rsquo;re level with your body. Hold for three seconds, then swap. Imagine a cup of tea on your lower back, and don&rsquo;t spill it.</p>
+      <p class="amt">5 to 8 each side, a round or two.</p>
+      <div class="film" data-id="XyyUghRSf3c"><button type="button" aria-label="Play the film: Bird dog"><img src="https://i.ytimg.com/vi/XyyUghRSf3c/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Bird dog</span></button></div>
+    </div>
+    <div class="mv last">
+      <h3>3. Hip hinge with a broom</h3>
+      <p class="why">Teaches you to bend at your hips, which is the one you&rsquo;ll use all day.</p>
+      
+      <p>Hold a broom handle down your back so it touches your head, the middle of your back and your tailbone. Push your hips back and tip forward, keeping all three touching. Only go as far as you can without losing one. Then squeeze your backside and stand up.</p>
+      <p class="amt">10 to 15 slow ones.</p>
+      <div class="film" data-id="6ed3MLCkkyY"><button type="button" aria-label="Play the film: Hip hinge with a broom"><img src="https://i.ytimg.com/vi/6ed3MLCkkyY/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="pl"></span><span class="lb">Hip hinge with a broom</span></button></div>
+    </div>
+    <p>Do a little most days and give it a few weeks. If your hips are stiff as well, and they usually are, <a class="t" href="/tight-hips/">do the hip ones too</a>.</p>
+
+    <h2 id="looked-at">When to get it looked at</h2>
+    <p><a class="t" href="https://www.nhs.uk/conditions/back-pain/" target="_blank" rel="noopener">The NHS says</a> to call 999 or go to A&amp;E if you have back pain and:</p>
+    <ul>
+      <li>pain, tingling, weakness or numbness in both legs</li>
+      <li>numbness round your genitals or back passage, or any change in feeling during sex</li>
+      <li>trouble peeing, or you can&rsquo;t control your bladder or bowels</li>
+      <li>chest pain</li>
+      <li>it started after a serious accident</li>
+    </ul>
+    <p style="margin-top:15px;">Get help from 111 if you feel feverish or unwell with it, or the pain is severe and came on suddenly or is getting worse fast.</p>
+    <p>See your GP if:</p>
+    <ul>
+      <li>it hasn&rsquo;t improved after a few weeks, or it&rsquo;s stopping you doing things</li>
+      <li>it&rsquo;s worse at night, or rest doesn&rsquo;t help</li>
+      <li>it&rsquo;s worse when you cough, sneeze or go to the loo</li>
+      <li>you&rsquo;ve lost weight without trying</li>
+      <li>there&rsquo;s a lump, or your back has changed shape</li>
+      <li>the pain is up between your shoulders</li>
+      <li>it goes down your leg, or your leg is numb or weak</li>
+      <li>it&rsquo;s <a class="t" href="https://www.whittington.nhs.uk/mini-apps/leaflet/?id=492" target="_blank" rel="noopener">stiff for more than half an hour every morning</a> and has been for three months or more, which can be a type of arthritis that needs its own treatment</li>
+    </ul>
+    <p style="margin-top:15px;">In many areas you can also book in with an NHS physio without seeing your GP first. I can&rsquo;t see your back from here, so this page is general advice and doesn&rsquo;t replace either of them.</p>
+  </div></div>
+</section>
+
+<section class="section-tint" id="online">
+  <div class="wrap">
+    <div class="pt">
+      <img src="/james.jpg" width="1080" height="1440" alt="James Baker, personal trainer" loading="lazy">
+      <div>
+        <h2 class="section-title">Want me to work out what&rsquo;s behind yours?</h2>
+        <p>Those three moves are a good start for most backs. Yours has its own history, though, and that&rsquo;s the bit I&rsquo;d want to hear about.</p>
+        <p>I&rsquo;m an online personal trainer for people over 50. You tell me about your back and whatever came before it, and I write you four programmes a month around it, for the kit you&rsquo;ve got. You tell me how each one went, and that shapes the next. It&rsquo;s &pound;100 a month with no contract, wherever you live.</p>
+        <div class="hero-cta">
+          <button type="button" class="btn" data-talk data-subject="My%20lower%20back%20is%20stiff%20in%20the%20morning">Tell me about your back</button>
+          <a class="btn-ghost" href="/programme/">See how it works</a>
+        </div>
+        <p class="small">There&rsquo;s a whole chapter on backs in <a href="/book.html">my book, Make a Fuss</a>, if you&rsquo;d sooner do it yourself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap"><div class="art">
+    <h2 style="margin-top:0;">More like this</h2>
+    <ul class="more">
+      <li><a class="t" href="/knee-pain-stairs/">Why does my knee hurt going down stairs?</a></li>
+      <li><a class="t" href="/shoulder-pain-reaching/">Why does my shoulder hurt when I reach up or behind me?</a></li>
+      <li><a class="t" href="/tight-hips/">Can tight hips cause knee and back pain?</a></li>
+    </ul>
+  </div></div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot-inner">
+    <div class="foot-brand">JB Health<span>Built for bodies with mileage</span></div>
+    <div class="foot-links">
+      <a href="/book.html">The book</a>
+      <a href="/programme/">The programme</a>
+      <a href="/v/">The films</a>
+      <a href="/bath/">In Bath</a>
+      <a href="mailto:james@jbhealth.co.uk?subject=Training%20with%20you&body=Hi%2C%0A%0AI%27d%20like%20to%20find%20out%20more%20about%20the%20training%20you%20offer.%0A%0ATo%20give%20you%20a%20bit%20to%20go%20on%3A%0A-%20A%20little%20about%20me%20%28age%2C%20how%20active%20I%20am%20now%29%3A%0A-%20What%20I%27d%20like%20to%20work%20on%3A%0A-%20Any%20old%20injuries%2C%20niggles%20or%20restrictions%3A%0A%0AThanks%21">james@jbhealth.co.uk</a>
+      <a href="https://jbhealth.co.uk/programs/privacy.html" target="_blank" rel="noopener">Privacy</a>
+      <span class="foot-social">
+        <a href="https://facebook.com/jbhealthuk" target="_blank" rel="noopener" aria-label="JB Health on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2E86C1" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.89v2.25h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+        <a href="https://www.instagram.com/JBHealthUK" target="_blank" rel="noopener" aria-label="JB Health on Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="#2E86C1" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12s.014 3.668.072 4.948c.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24s3.668-.014 4.948-.072c4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        <a href="https://www.youtube.com/@JBHealthUK" target="_blank" rel="noopener" aria-label="JB Health on YouTube"><svg width="22" height="22" viewBox="0 0 24 24" fill="#2E86C1" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      </span>
+    </div>
+    <div class="foot-copy">&copy; 2026 JB Health &middot; Online, wherever you are &middot; jbhealth.co.uk &middot; Built for bodies with mileage.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var nav=document.querySelector('.nav'), hero=document.getElementById('top');
+  if(!nav||!hero) return;
+  function check(){ nav.classList.toggle('past-hero', hero.getBoundingClientRect().bottom < 70); }
+  check();
+  window.addEventListener('scroll',check,{passive:true});
+  window.addEventListener('resize',check,{passive:true});
+})();
+</script>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "573249cce15f437085422c56c59a8c4b"}'></script><!-- End Cloudflare Web Analytics -->
+
+<div class="talk-back" id="talkBack"></div>
+<div class="talk-sheet" id="talkSheet" role="dialog" aria-labelledby="talkTitle">
+  <h3 id="talkTitle">How would you like to talk?</h3>
+  <p>I read every message myself and reply personally.</p>
+  <a class="talk-opt" id="talkEmail" href="#">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+    <span>Email<small>james@jbhealth.co.uk</small></span>
+  </a>
+  <a class="talk-opt" id="talkWa" href="#" target="_blank" rel="noopener">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.2 12c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88z"/></svg>
+    <span>WhatsApp<small>usually the quickest</small></span>
+  </a>
+  <button type="button" class="talk-close" id="talkClose">Not now</button>
+</div>
+<script>
+(function(){
+  var back=document.getElementById('talkBack'),sheet=document.getElementById('talkSheet'),
+      em=document.getElementById('talkEmail'),wa=document.getElementById('talkWa');
+  var BODY="Hi%2C%0A%0AI%27d%20like%20to%20find%20out%20more%20about%20the%20training%20you%20offer.%0A%0ATo%20give%20you%20a%20bit%20to%20go%20on%3A%0A-%20A%20little%20about%20me%20%28age%2C%20how%20active%20I%20am%20now%29%3A%0A-%20What%20I%27d%20like%20to%20work%20on%3A%0A-%20Any%20old%20injuries%2C%20niggles%20or%20restrictions%3A%0A%0AThanks%21";
+  function open(subject){
+    em.href='mailto:james@jbhealth.co.uk?subject='+subject+'&body='+BODY;
+    wa.href='https://wa.me/447469001785?text='+encodeURIComponent('Hi James, '+decodeURIComponent(subject).toLowerCase()+'. I\'d like to find out more.');
+    back.classList.add('open');sheet.classList.add('open');
+  }
+  function close(){back.classList.remove('open');sheet.classList.remove('open');}
+  document.querySelectorAll('[data-talk]').forEach(function(b){b.addEventListener('click',function(){open(b.getAttribute('data-subject')||'Training%20with%20you');});});
+  back.addEventListener('click',close);document.getElementById('talkClose').addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  em.addEventListener('click',close);wa.addEventListener('click',close);
+})();
+</script>
+<script>
+document.querySelectorAll('.film button').forEach(function(b){b.addEventListener('click',function(){
+  var p=b.parentNode,i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+p.dataset.id+'?autoplay=1&rel=0&playsinline=1';
+  i.allow='autoplay;encrypted-media;picture-in-picture';i.allowFullscreen=true;i.title=b.getAttribute('aria-label');p.innerHTML='';p.appendChild(i);});});
+</script>
+<script>
+/* The wooden figure clips: each loads as you reach it, plays silently on a loop and stops when it's off screen. */
+(function(){var v=[].slice.call(document.querySelectorAll('.fig video'));if(!v.length)return;
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function load(x){if(!x.getAttribute('src'))x.src=x.getAttribute('data-src')}
+function go(x){load(x);var p=x.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='NotAllowedError')btn(x)})}
+function btn(x){var b=x.closest('.fig').querySelector('.play');b.hidden=false;b.onclick=function(){if(still)x.loop=false;go(x);if(!still)b.hidden=true}}
+if(still||!('IntersectionObserver' in window)){v.forEach(btn);return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)go(e.target);else e.target.pause()})},{rootMargin:'150px 0px'});v.forEach(function(x){o.observe(x)})})();
+</script>
+</body>
+</html>
